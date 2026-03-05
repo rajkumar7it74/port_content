@@ -1,0 +1,36 @@
+port_content.port_settings:
+  path: '/admin/config/port_content/settings'
+  defaults:
+    _form: '\Drupal\port_content\Form\Settings'
+    _title: 'Port content configurations'
+  requirements:
+    _permission: 'access administration pages'
+  options:
+    _admin_route: TRUE
+
+port_content.entity_import_form:
+  path: '/admin/config/port_content/content_import'
+  defaults:
+    _form: '\Drupal\port_content\Form\ImportEntityForm'
+    _title: 'Import Port content package'
+  requirements:
+    _permission: 'access administration pages'
+  options:
+    _admin_route: TRUE
+
+port_content.export_terms_users:
+  path: '/admin/structure/port_content_export_terms_users'
+  defaults:
+    _form: '\Drupal\port_content\Form\ExportTermUser'
+    _title: 'Export terms and users'
+  requirements:
+    _permission: 'administer site configuration'
+
+port_content.download_package:
+  path: '/admin/entity-deploy/package/{package_id}'
+  defaults:
+    _controller: '\Drupal\port_content\Controller\EntityDeployController::download'
+  methods: [GET]
+  requirements:
+    _access: 'TRUE'
+

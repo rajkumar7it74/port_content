@@ -1,0 +1,17 @@
+<?php
+
+/**
+ * @file
+ * Entity deploy utility.
+ */
+
+use Drupal\Core\Form\FormStateInterface;
+
+/**
+ * Implements hook_form_BASE_FORM_ID_alter() for node_form().
+ *
+ * Kept as a placeholder in case future form alterations are needed
+ * for the port_content module.
+ */
+function port_content_form_node_form_alter(array &$form, FormStateInterface $form_state): void {
+}

@@ -1,0 +1,21 @@
+port_content.port_settings:
+  title: 'Port content configurations'
+  route_name: port_content.port_settings
+  description: 'Port content configuration'
+  parent: system.admin_config_services
+  weight: 100
+
+port_content.content_import:
+  title: 'Import Port content package'
+  route_name: port_content.entity_import_form
+  description: 'Import Port content package'
+  parent: system.admin_config_services
+  weight: 100
+
+port_content.export_terms_users:
+  title: 'Port content: export contents and terms'
+  route_name: port_content.export_terms_users
+  description: 'Export contents and terms'
+  parent: system.admin_config_services
+  weight: 99
+

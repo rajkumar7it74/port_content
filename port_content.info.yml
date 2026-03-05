@@ -1,0 +1,11 @@
+name: Port content
+type: module
+description: 'Port content between environments of the same site like from dev to stage.'
+package: Migration
+
+core_version_requirement: '^10 || ^11 || ^12'
+
+dependencies:
+  - drupal:action
+  - drupal:serialization
+

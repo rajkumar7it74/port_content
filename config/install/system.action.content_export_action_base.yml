@@ -1,0 +1,11 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - action
+    - node
+    - port_content
+id: export_uitlity
+label: 'Content Export'
+type: node
+plugin: export_action_base
